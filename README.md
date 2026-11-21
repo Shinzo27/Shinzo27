@@ -5,10 +5,14 @@
 <!--  is in the images, the layout is this markdown.                            -->
 <!-- ══════════════════════════════════════════════════════════════════════════ -->
 
+<a href="https://prathampatel.in" target="_blank">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg">
-  <img src="./cards/hero.svg" alt="Pratham Patel — AI-native full-stack developer, Surat" width="100%">
+  <img src="./cards/hero.svg" alt="Pratham Patel — AI-native full-stack developer, Surat — prathampatel.in" width="100%">
 </picture>
+</a>
+
+<p align="center"><a href="https://prathampatel.in"><b>prathampatel.in&nbsp;↗</b></a></p>
 
 ### whoami
 
