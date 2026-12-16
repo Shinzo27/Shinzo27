@@ -392,7 +392,8 @@ text{transform-box:fill-box;}
 <rect x="795.9" y="132.7" width="10.8" height="10.8" rx="2.2" fill="#5566C8" class="cell" style="animation:cellIn .42s ease-out 0.761s both"/>
 <rect x="795.9" y="147.6" width="10.8" height="10.8" rx="2.2" fill="#38428A" class="cell" style="animation:cellIn .42s ease-out 0.765s both"/>
 <rect x="810.9" y="58.0" width="10.8" height="10.8" rx="2.2" fill="#38428A" class="cell" style="animation:cellIn .42s ease-out 0.752s both"/>
-<rect x="810.9" y="72.9" width="10.8" height="10.8" rx="2.2" fill="#2E2E28" class="cell" style="animation:cellIn .42s ease-out 0.756s both"/>
+<rect x="810.9" y="72.9" width="10.8" height="10.8" rx="2.2" fill="#38428A" class="cell" style="animation:cellIn .42s ease-out 0.756s both"/>
+<rect x="810.9" y="87.9" width="10.8" height="10.8" rx="2.2" fill="#2E2E28" class="cell" style="animation:cellIn .42s ease-out 0.760s both"/>
 <rect x="810.9" y="147.6" width="10.8" height="10.8" rx="2.2" fill="#38428A" class="cell" style="animation:cellIn .42s ease-out 0.776s both"/>
 <text x="699.4" y="40.0" font-family="mono" font-size="9.5" fill="#9A998D" text-anchor="end" letter-spacing="1.300" class="fade" style="animation-delay:.9s">LESS</text>
 <rect x="709.4" y="31" width="10.8" height="10.8" rx="2.2" fill="#2E2E28" class="fade" style="animation-delay:0.90s"/>
@@ -401,11 +402,11 @@ text{transform-box:fill-box;}
 <rect x="754.3" y="31" width="10.8" height="10.8" rx="2.2" fill="#7285F2" class="fade" style="animation-delay:1.05s"/>
 <rect x="769.2" y="31" width="10.8" height="10.8" rx="2.2" fill="#8B9CFF" class="fade" style="animation-delay:1.10s"/>
 <text x="784.0" y="40.0" font-family="mono" font-size="9.5" fill="#9A998D" letter-spacing="1.300" class="fade" style="animation-delay:1.2s">MORE</text>
-<text x="34.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.05s">752</text>
+<text x="34.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.05s">753</text>
 <text x="34.0" y="221.0" font-family="mono" font-size="9.5" fill="#9A998D" letter-spacing="1.400" class="fade" style="animation-delay:1.15s">CONTRIBUTIONS</text>
-<text x="232.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.13s">137</text>
+<text x="232.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.13s">138</text>
 <text x="232.0" y="221.0" font-family="mono" font-size="9.5" fill="#9A998D" letter-spacing="1.400" class="fade" style="animation-delay:1.23s">ACTIVE DAYS</text>
-<text x="430.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.21s">30</text>
+<text x="430.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.21s">31</text>
 <text x="430.0" y="221.0" font-family="mono" font-size="9.5" fill="#9A998D" letter-spacing="1.400" class="fade" style="animation-delay:1.31s">DAY STREAK</text>
 <text x="628.0" y="204.0" font-family="serif" font-size="30" fill="#F2F1EA" class="riseSm" style="animation-delay:1.29s">48</text>
 <text x="628.0" y="221.0" font-family="mono" font-size="9.5" fill="#9A998D" letter-spacing="1.400" class="fade" style="animation-delay:1.39s">BEST DAY · NOV 30</text>
